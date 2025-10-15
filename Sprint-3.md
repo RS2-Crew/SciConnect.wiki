@@ -8,7 +8,9 @@
 - Finished implementation of MainService with connection of entities.
 
 ### Jovan Rumenić
-- Finished implementation of MainService frontend and started implementation of AnalyticsService
+- Finished implementation of MainService frontend 
+- Started implementation of AnalyticsService
 
 ### Slobodan Jovanović
-- Finished implementation of MainService frontend and started implementation of AnalyticsService
+- Finished implementation of MainService frontend 
+- Started implementation of AnalyticsService
