@@ -8,7 +8,9 @@
 - Implemented Get, Add, Delete features in MainService for entities
 
 ### Jovan Rumenić
-- Finished implementation of IdentityService frontend, started implementation of MainService frontend
+- Finished implementation of IdentityService frontend
+- Started implementation of MainService frontend
 
 ### Slobodan Jovanović
-- Finished implementation of IdentityService frontend, started implementation of MainService frontend
+- Finished implementation of IdentityService frontend 
+- Started implementation of MainService frontend
