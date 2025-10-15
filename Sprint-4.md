@@ -1,14 +1,23 @@
 ### Nikola Stojanović
-- Added Redis caching in IdentityService for registration validation, implemented bugfixes and performed final testing
+- Added Redis caching in IdentityService for registration validation
+- Implemented bugfixes
+- Performed final testing
 
 ### Vuk Stefanović
-- Implemented bugfixes and performed final testing
+- Implemented bugfixes
+- Performed final testing
 
 ### Dimitrije Marković
-- Implemented AutoCompleteService implemented performed final testing and generated documentation
+- Implemented AutoCompleteService 
+- Performed final testing 
+- Generated documentation
 
 ### Jovan Rumenić
-- Finished implementation of AnalyticsService and it's frontend, implemented bugfixes and performed final testing
+- Finished implementation of AnalyticsService and it's frontend
+- Implemented bugfixes 
+- Performed final testing
 
 ### Slobodan Jovanović
-- Finished implementation of AnalyticsService and it's frontend, implemented bugfixes and performed final testing
+- Finished implementation of AnalyticsService and it's frontend
+- Implemented bugfixes 
+- Performed final testing
